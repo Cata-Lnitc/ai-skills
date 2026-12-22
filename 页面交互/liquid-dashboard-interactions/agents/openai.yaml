@@ -1,0 +1,4 @@
+interface:
+  display_name: "页面液态高亮块与仪表盘交互"
+  short_description: "为仪表盘添加液态菜单高亮、卡片追光、原位放大、时间筛选、命令面板与玻璃停靠栏"
+  default_prompt: "请用 $liquid-dashboard-interactions 为当前页面选择合适的交互，保留原有业务逻辑与品牌样式。"
