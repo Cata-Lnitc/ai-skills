@@ -2,7 +2,7 @@
 
 Use this skill to turn conversational requirements into work that a product owner, designer, developer, or tester can check. The skill works from supplied text and does not require a particular model, framework, or external service.
 
-[Read the full instructions](ai-requirements-engineering/SKILL.md) · [Download the portable package](https://github.com/Cata-Lnitc/codex-skills/raw/refs/heads/main/需求工程/智能需求工程.skill) · [Browse the skill folder](ai-requirements-engineering)
+[Read the full instructions](ai-requirements-engineering/SKILL.md) · [Download the portable package](https://github.com/Cata-Lnitc/ai-skills/raw/refs/heads/main/requirements-engineering/智能需求工程.skill) · [Browse the skill folder](ai-requirements-engineering)
 
 ## Choose a way to use it
 

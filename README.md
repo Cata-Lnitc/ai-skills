@@ -4,8 +4,8 @@ Write a specification, design dashboard interactions, or edit text in a screensh
 
 | Skill | Use it when you need to | Start here |
 | --- | --- | --- |
-| [Requirements Engineering](需求工程/README.md) | Turn notes into a product specification, a coding prompt, a task plan, or a one-page brief | [Read the skill](需求工程/ai-requirements-engineering/SKILL.md) · [Download the skill package](https://github.com/Cata-Lnitc/ai-skills/raw/refs/heads/main/需求工程/智能需求工程.skill) |
-| [Liquid Highlight and Dashboard Interactions](页面交互/README.md) | Add motion to navigation, charts, filters, and keyboard search without changing business rules | [Read the skill](页面交互/liquid-dashboard-interactions/SKILL.md) · [View the demo source](页面交互/liquid-dashboard-interactions/assets/dashboard.html) |
+| [Requirements Engineering](requirements-engineering/README.md) | Turn notes into a product specification, a coding prompt, a task plan, or a one-page brief | [Read the skill](requirements-engineering/ai-requirements-engineering/SKILL.md) · [Download the skill package](https://github.com/Cata-Lnitc/ai-skills/raw/refs/heads/main/requirements-engineering/智能需求工程.skill) |
+| [Liquid Highlight and Dashboard Interactions](ui-interactions/README.md) | Add motion to navigation, charts, filters, and keyboard search without changing business rules | [Read the skill](ui-interactions/liquid-dashboard-interactions/SKILL.md) · [View the demo source](ui-interactions/liquid-dashboard-interactions/assets/dashboard.html) |
 | [Seamless Text Edit](image-editing/README.md) | Replace one line in a screenshot or label and keep the surrounding layout | [Read the skill](image-editing/seamless-text-edit/SKILL.md) · [View the offline editor source](image-editing/seamless-text-edit/assets/editor.html) |
 
 ## Requirements Engineering
@@ -21,7 +21,7 @@ Start with a conversation, meeting notes, or a change request. The skill preserv
 
 > Turn these notes into a quick brief. Sales staff can see only their own quotes. Managers can see all quotes in their region. Flag any missing approval rules and include one access-denied example.
 
-**Use it across platforms.** The instructions are plain Markdown. You can prepare prompts for Codex, Claude Code, Cursor, Trae, and other assistants. Use the package only if your tool accepts this format. Otherwise, load the skill folder or paste the instructions into a conversation. See the [cross-platform guide](需求工程/README.md) for the three options.
+**Use it across platforms.** The instructions are plain Markdown. You can prepare prompts for Codex, Claude Code, Cursor, Trae, and other assistants. Use the package only if your tool accepts this format. Otherwise, load the skill folder or paste the instructions into a conversation. See the [cross-platform guide](requirements-engineering/README.md) for the three options.
 
 ## Liquid Highlight and Dashboard Interactions
 
@@ -36,7 +36,7 @@ Choose the interaction that explains a change of state. Keep the existing routes
 | 05 | Command palette | Search, Ctrl+K, or ⌘K opens a filtered list. Use the arrow keys and Enter to navigate. |
 | 06 | Glass dock | Navigation moves to the bottom. Nearby icons grow while a dot marks the current page. |
 
-[Design prompts](页面交互/liquid-dashboard-interactions/references/video-prompts.md) · [Implementation and acceptance checks](页面交互/liquid-dashboard-interactions/references/interaction-guide.md)
+[Design prompts](ui-interactions/liquid-dashboard-interactions/references/video-prompts.md) · [Implementation and acceptance checks](ui-interactions/liquid-dashboard-interactions/references/interaction-guide.md)
 
 **Try the demo offline.** [Download the collection](https://github.com/Cata-Lnitc/ai-skills/archive/refs/heads/main.zip), extract it, and open `dashboard.html` in a browser. It uses simulated sales data and needs no server. Select a channel, expand a chart, switch cards using the thumbnail strip, and press Esc to return. Use the controls in the upper right to change the period, search, or switch navigation layouts.
 

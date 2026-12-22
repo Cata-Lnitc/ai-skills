@@ -16,7 +16,7 @@ Use one interaction to explain where the user is, what changed, or how to return
 
 ## Explore the offline example
 
-[Download the collection](https://github.com/Cata-Lnitc/codex-skills/archive/refs/heads/main.zip) and open `liquid-dashboard-interactions/assets/dashboard.html` from this category. The example is self-contained and uses fictional business data. The search palette responds to Ctrl+K or ⌘K. Esc closes the active layer.
+[Download the collection](https://github.com/Cata-Lnitc/ai-skills/archive/refs/heads/main.zip) and open `liquid-dashboard-interactions/assets/dashboard.html` from this category. The example is self-contained and uses fictional business data. The search palette responds to Ctrl+K or ⌘K. Esc closes the active layer.
 
 The interaction guide also covers request conflicts, denied access, loading states, and failure recovery. Those checks need the target application's own data and permissions.
 
