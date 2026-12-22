@@ -1,11 +1,12 @@
 # AI Skills Collection
 
-Turn a rough request into a clear specification, then design the interactions that make it usable. Each skill works on its own. The collection includes Chinese instructions, English usage guides, and a local dashboard demo.
+Write a specification, design dashboard interactions, or edit text in a screenshot. Each skill works independently. The dashboard demo and image editor run locally in your browser.
 
 | Skill | Use it when you need to | Start here |
 | --- | --- | --- |
-| [Requirements Engineering](需求工程/README.md) | Turn notes into a product specification, a coding prompt, a task plan, or a one-page brief | [Read the skill](需求工程/ai-requirements-engineering/SKILL.md) · [Download the skill package](https://github.com/Cata-Lnitc/codex-skills/raw/refs/heads/main/需求工程/智能需求工程.skill) |
+| [Requirements Engineering](需求工程/README.md) | Turn notes into a product specification, a coding prompt, a task plan, or a one-page brief | [Read the skill](需求工程/ai-requirements-engineering/SKILL.md) · [Download the skill package](https://github.com/Cata-Lnitc/ai-skills/raw/refs/heads/main/需求工程/智能需求工程.skill) |
 | [Liquid Highlight and Dashboard Interactions](页面交互/README.md) | Add motion to navigation, charts, filters, and keyboard search without changing business rules | [Read the skill](页面交互/liquid-dashboard-interactions/SKILL.md) · [View the demo source](页面交互/liquid-dashboard-interactions/assets/dashboard.html) |
+| [Seamless Text Edit](image-editing/README.md) | Replace one line in a screenshot or label and keep the surrounding layout | [Read the skill](image-editing/seamless-text-edit/SKILL.md) · [View the offline editor source](image-editing/seamless-text-edit/assets/editor.html) |
 
 ## Requirements Engineering
 
@@ -37,12 +38,18 @@ Choose the interaction that explains a change of state. Keep the existing routes
 
 [Design prompts](页面交互/liquid-dashboard-interactions/references/video-prompts.md) · [Implementation and acceptance checks](页面交互/liquid-dashboard-interactions/references/interaction-guide.md)
 
-**Try the demo offline.** [Download the collection](https://github.com/Cata-Lnitc/codex-skills/archive/refs/heads/main.zip), extract it, and open `dashboard.html` in a browser. It uses simulated sales data and needs no server. Select a channel, expand a chart, switch cards using the thumbnail strip, and press Esc to return. Use the controls in the upper right to change the period, search, or switch navigation layouts.
+**Try the demo offline.** [Download the collection](https://github.com/Cata-Lnitc/ai-skills/archive/refs/heads/main.zip), extract it, and open `dashboard.html` in a browser. It uses simulated sales data and needs no server. Select a channel, expand a chart, switch cards using the thumbnail strip, and press Esc to return. Use the controls in the upper right to change the period, search, or switch navigation layouts.
+
+## Seamless Text Edit
+
+Update a label, product code, or measurement in an image. [Download the collection](https://github.com/Cata-Lnitc/ai-skills/archive/refs/heads/main.zip), extract it, and open `image-editing/seamless-text-edit/assets/editor.html` in your browser. Drag around one line, type the new text, check the preview, and download a PNG. The editor processes images locally.
+
+[Editing guide](image-editing/README.md) · [Optional scripts and pixel checks](image-editing/seamless-text-edit/references/local-tools.md)
 
 ## Use a skill folder
 
-1. Download and extract the collection. Find `ai-requirements-engineering` or `liquid-dashboard-interactions`.
+1. Download and extract the collection. Find `ai-requirements-engineering`, `liquid-dashboard-interactions`, or `seamless-text-edit`.
 2. Copy the selected folder, including its `SKILL.md` and any supporting files, into the skill location used by your assistant. Keep the folder name intact. Check for local changes before replacing an existing copy.
-3. Start a new session and select the skill. In Codex, the explicit calls are `$ai-requirements-engineering` and `$liquid-dashboard-interactions`. Other tools may use a different invocation method.
+3. Start a new session and select the skill. In Codex, the explicit calls are `$ai-requirements-engineering`, `$liquid-dashboard-interactions`, and `$seamless-text-edit`. Other tools may use a different invocation method.
 
 For a single request, open the relevant instructions and provide only the context the task needs. The [original requirements engineering repository](https://github.com/Cata-Lnitc/ai-requirements-engineering) remains available separately.

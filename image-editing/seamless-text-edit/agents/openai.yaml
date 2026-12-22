@@ -1,0 +1,4 @@
+interface:
+  display_name: "Seamless Text Edit"
+  short_description: "Replace a line of text in an image with a local preview"
+  default_prompt: "Use $seamless-text-edit to replace the top label in my screenshot with Shipping details while preserving the subtitle and border."
