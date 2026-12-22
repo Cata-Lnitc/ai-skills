@@ -1,40 +1,48 @@
-# 中文技能合集
+# AI Skills Collection
 
-按使用场景查找技能。每项技能有独立目录，可以单独安装，也可以直接查看示例。
+Turn a rough request into a clear specification, then design the interactions that make it usable. Each skill works on its own. The collection includes Chinese instructions, English usage guides, and a local dashboard demo.
 
-## 页面交互
-
-### [页面液态高亮块与仪表盘交互](页面交互/liquid-dashboard-interactions/SKILL.md)
-
-为管理后台、经营看板和业务工作台设计交互。可以只改一处导航，也可以把几个效果组合成可操作的离线原型。已有项目优先沿用原来的品牌、组件、权限与数据口径。
-
-| 编号 | 交互 | 用在什么地方 |
+| Skill | Use it when you need to | Start here |
 | --- | --- | --- |
-| 01 | 液态高亮块 | 切换菜单时，玻璃胶囊沿移动方向拉伸，滑到新位置后回弹 |
-| 02 | 卡片追光 | 柔光与局部亮边跟随指针，卡片轻微倾斜，移出后复位 |
-| 03 | 模块原位放大 | 从原卡片展开详情，通过底部缩略条切换模块，再回到网格 |
-| 04 | 水滴分裂筛选 | 展开时间选项，选定后合拢，指标和图表同步过渡 |
-| 05 | 命令面板 | 用搜索按钮、Ctrl+K 或 ⌘K 查找入口，方向键选择，回车跳转 |
-| 06 | 玻璃停靠栏 | 把菜单移到底部，图标按指针距离放大，保留当前页标记 |
+| [Requirements Engineering](需求工程/README.md) | Turn notes into a product specification, a coding prompt, a task plan, or a one-page brief | [Read the skill](需求工程/ai-requirements-engineering/SKILL.md) · [Download the skill package](https://github.com/Cata-Lnitc/codex-skills/raw/refs/heads/main/需求工程/智能需求工程.skill) |
+| [Liquid Highlight and Dashboard Interactions](页面交互/README.md) | Add motion to navigation, charts, filters, and keyboard search without changing business rules | [Read the skill](页面交互/liquid-dashboard-interactions/SKILL.md) · [View the demo source](页面交互/liquid-dashboard-interactions/assets/dashboard.html) |
 
-[设计提示词](页面交互/liquid-dashboard-interactions/references/video-prompts.md) · [实现与验收指南](页面交互/liquid-dashboard-interactions/references/interaction-guide.md) · [离线示例源码](页面交互/liquid-dashboard-interactions/assets/dashboard.html)
+## Requirements Engineering
 
-## 先看效果
+Start with a conversation, meeting notes, or a change request. The skill preserves exact names and numbers, separates decisions from assumptions, and flags unresolved questions. Choose the output that fits your next step.
 
-在仓库首页选择 **Code → Download ZIP**。解压后用浏览器打开 `页面交互/liquid-dashboard-interactions/assets/dashboard.html`。示例使用模拟数据，无需服务器。
+| Mode | Output | Best for |
+| --- | --- | --- |
+| A | Full specification | Aligning scope, roles, data, workflows, and acceptance criteria |
+| B | Coding prompt | Giving a coding assistant an implementation plan with clear boundaries |
+| C | Task breakdown | Sequencing work by dependencies, inputs, outputs, and completion criteria |
+| D | Quick brief | Reviewing the goal, constraints, and open questions before committing to a design |
 
-先切换左侧渠道，再把鼠标移到指标卡上。点开销售走势，用底部缩略卡换到另一项，按 Esc 收回。右上角可以切换统计周期、搜索渠道或切换为停靠栏。
+> Turn these notes into a quick brief. Sales staff can see only their own quotes. Managers can see all quotes in their region. Flag any missing approval rules and include one access-denied example.
 
-## 在本机使用
+**Use it across platforms.** The instructions are plain Markdown. You can prepare prompts for Codex, Claude Code, Cursor, Trae, and other assistants. Use the package only if your tool accepts this format. Otherwise, load the skill folder or paste the instructions into a conversation. See the [cross-platform guide](需求工程/README.md) for the three options.
 
-将解压后的整个 `liquid-dashboard-interactions` 文件夹放入本机的 Codex 技能目录，保留里面的 `agents`、`assets`、`references` 和 `SKILL.md`。默认位置为 `~/.codex/skills/`，自定义环境使用对应的技能目录。若已有同名目录，先核对版本与本地改动。
+## Liquid Highlight and Dashboard Interactions
 
-打开新会话，使用中文名称「页面液态高亮块与仪表盘交互」或调用标识 `$liquid-dashboard-interactions`。原口令 `页面液态高亮块dashboard交互skill` 也列在技能说明中。
+Choose the interaction that explains a change of state. Keep the existing routes, permissions, and data definitions.
 
-**只改一处**
+| ID | Interaction | What the user sees |
+| --- | --- | --- |
+| 01 | Liquid highlight | A glass pill stretches toward the selected menu item, glides into place, and settles. |
+| 02 | Pointer light | A soft glow follows the pointer. The nearest edge lights up and the card tilts by up to 4°. |
+| 03 | Expand in place | A card expands into a detail view. The remaining cards form a thumbnail strip for switching views. |
+| 04 | Liquid time filter | One pill splits into time ranges. Selecting a range updates the figures and chart together. |
+| 05 | Command palette | Search, Ctrl+K, or ⌘K opens a filtered list. Use the arrow keys and Enter to navigate. |
+| 06 | Glass dock | Navigation moves to the bottom. Nearby icons grow while a dot marks the current page. |
 
-> 使用页面液态高亮块与仪表盘交互，只给左侧菜单加 01。保留原有路由、权限、字号和配色。
+[Design prompts](页面交互/liquid-dashboard-interactions/references/video-prompts.md) · [Implementation and acceptance checks](页面交互/liquid-dashboard-interactions/references/interaction-guide.md)
 
-**制作交互原型**
+**Try the demo offline.** [Download the collection](https://github.com/Cata-Lnitc/codex-skills/archive/refs/heads/main.zip), extract it, and open `dashboard.html` in a browser. It uses simulated sales data and needs no server. Select a channel, expand a chart, switch cards using the thumbnail strip, and press Esc to return. Use the controls in the upper right to change the period, search, or switch navigation layouts.
 
-> 使用 $liquid-dashboard-interactions，为订单工作台做 03 和 04 的离线原型。用模拟数据，保留筛选状态，不接入实际订单系统。
+## Use a skill folder
+
+1. Download and extract the collection. Find `ai-requirements-engineering` or `liquid-dashboard-interactions`.
+2. Copy the selected folder, including its `SKILL.md` and any supporting files, into the skill location used by your assistant. Keep the folder name intact. Check for local changes before replacing an existing copy.
+3. Start a new session and select the skill. In Codex, the explicit calls are `$ai-requirements-engineering` and `$liquid-dashboard-interactions`. Other tools may use a different invocation method.
+
+For a single request, open the relevant instructions and provide only the context the task needs. The [original requirements engineering repository](https://github.com/Cata-Lnitc/ai-requirements-engineering) remains available separately.
