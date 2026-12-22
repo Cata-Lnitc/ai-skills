@@ -1,12 +1,12 @@
 # AI Skills Collection
 
-Write a specification, design dashboard interactions, or edit text in a screenshot. Each skill works independently. The dashboard demo and image editor run locally in your browser.
+Write a specification, design dashboard interactions, or edit text in a screenshot. Each skill works independently. The dashboard demo and image editor run locally in your browser. Pick a task below to copy an English prompt directly into your assistant.
 
 | Skill | Use it when you need to | Start here |
 | --- | --- | --- |
-| [Requirements Engineering](requirements-engineering/README.md) | Turn notes into a product specification, a coding prompt, a task plan, or a one-page brief | [Read the skill](requirements-engineering/ai-requirements-engineering/SKILL.md) · [Download the skill package](https://github.com/Cata-Lnitc/ai-skills/raw/refs/heads/main/requirements-engineering/智能需求工程.skill) |
-| [Liquid Highlight and Dashboard Interactions](ui-interactions/README.md) | Add motion to navigation, charts, filters, and keyboard search without changing business rules | [Read the skill](ui-interactions/liquid-dashboard-interactions/SKILL.md) · [View the demo source](ui-interactions/liquid-dashboard-interactions/assets/dashboard.html) |
-| [Seamless Text Edit](image-editing/README.md) | Replace one line in a screenshot or label and keep the surrounding layout | [Read the skill](image-editing/seamless-text-edit/SKILL.md) · [View the offline editor source](image-editing/seamless-text-edit/assets/editor.html) |
+| [Requirements Engineering](requirements-engineering/README.md) | Turn notes into a product specification, a coding prompt, a task plan, or a one-page brief | [Copy a prompt](requirements-engineering/README.md#copy-a-prompt) · [Read the skill](requirements-engineering/ai-requirements-engineering/SKILL.md) · [Download the skill package](https://github.com/Cata-Lnitc/ai-skills/raw/refs/heads/main/requirements-engineering/智能需求工程.skill) |
+| [Liquid Highlight and Dashboard Interactions](ui-interactions/README.md) | Add motion to navigation, charts, filters, and keyboard search without changing business rules | [Copy a prompt](ui-interactions/README.md#copy-a-prompt) · [Read the skill](ui-interactions/liquid-dashboard-interactions/SKILL.md) · [View the demo source](ui-interactions/liquid-dashboard-interactions/assets/dashboard.html) |
+| [Seamless Text Edit](image-editing/README.md) | Replace one line in a screenshot or label and keep the surrounding layout | [Copy a prompt](image-editing/README.md#copy-a-prompt) · [Read the skill](image-editing/seamless-text-edit/SKILL.md) · [View the offline editor source](image-editing/seamless-text-edit/assets/editor.html) |
 
 ## Requirements Engineering
 
@@ -53,3 +53,7 @@ Update a label, product code, or measurement in an image. [Download the collecti
 3. Start a new session and select the skill. In Codex, the explicit calls are `$ai-requirements-engineering`, `$liquid-dashboard-interactions`, and `$seamless-text-edit`. Other tools may use a different invocation method.
 
 For a single request, open the relevant instructions and provide only the context the task needs. The [original requirements engineering repository](https://github.com/Cata-Lnitc/ai-requirements-engineering) remains available separately.
+
+## Adding a skill
+
+Include a **Copy a prompt** section in the category README and link to it from the table above. Write a standalone English prompt for each common task. Put each prompt in its own fenced text block so readers can copy it without editing placeholders. Specify the input, the expected result, and a practical way to check it. Ask for missing essentials and flag anything the assistant cannot verify. Check the links and rendered prompts before publishing.
