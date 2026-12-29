@@ -1,4 +1,0 @@
-interface:
-  display_name: "国风水墨漫剧工作流"
-  short_description: "把诗词与对白编成水墨漫剧分镜、角色设定和逐镜提示词，按需制作与验收短片"
-  default_prompt: "请用 $guofeng-ink-manju-workflow 将我的原文编成国风水墨漫剧，保留原句，先交付带时间码的分镜与可直接复制的静帧、动态和转场提示词。"

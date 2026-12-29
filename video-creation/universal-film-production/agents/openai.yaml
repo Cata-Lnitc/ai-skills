@@ -1,0 +1,4 @@
+interface:
+  display_name: "通用影视制作技能包"
+  short_description: "拆解参考片，创作动漫、短剧、武侠、纪实与水墨电影，编排镜头并检查成片"
+  default_prompt: "请用 $universal-film-production 根据我的素材和目标选择合适的影视流程。先锁定视觉方向、角色与动作连续性，再按指定阶段交付分镜、制作提示词或成片，并列出实际验证结果。"
