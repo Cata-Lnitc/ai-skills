@@ -1,12 +1,13 @@
 # AI Skills Collection
 
-Write a specification, design dashboard interactions, or edit text in a screenshot. Each skill works independently. The dashboard demo and image editor run locally in your browser. Pick a task below to copy an English prompt directly into your assistant.
+Write a specification, design dashboard interactions, edit text in a screenshot, or storyboard an ink-wash short. Each skill works independently. The dashboard demo and image editor run locally in your browser. Pick a task below to copy an English prompt directly into your assistant.
 
 | Skill | Use it when you need to | Start here |
 | --- | --- | --- |
 | [Requirements Engineering](requirements-engineering/README.md) | Turn notes into a product specification, a coding prompt, a task plan, or a one-page brief | [Copy a prompt](requirements-engineering/README.md#copy-a-prompt) · [Read the skill](requirements-engineering/ai-requirements-engineering/SKILL.md) · [Download the skill package](https://github.com/Cata-Lnitc/ai-skills/raw/refs/heads/main/requirements-engineering/智能需求工程.skill) |
 | [Liquid Highlight and Dashboard Interactions](ui-interactions/README.md) | Add motion to navigation, charts, filters, and keyboard search without changing business rules | [Copy a prompt](ui-interactions/README.md#copy-a-prompt) · [Read the skill](ui-interactions/liquid-dashboard-interactions/SKILL.md) · [View the demo source](ui-interactions/liquid-dashboard-interactions/assets/dashboard.html) |
 | [Seamless Text Edit](image-editing/README.md) | Replace one line in a screenshot or label and keep the surrounding layout | [Copy a prompt](image-editing/README.md#copy-a-prompt) · [Read the skill](image-editing/seamless-text-edit/SKILL.md) · [View the offline editor source](image-editing/seamless-text-edit/assets/editor.html) |
+| [Video Creation](video-creation/README.md) | Turn a poem or dialogue into a timed ink-wash motion comic with consistent characters and transitions | [Copy a prompt](video-creation/README.md#copy-a-prompt) · [Read the skill](video-creation/guofeng-ink-manju-workflow/SKILL.md) · [Download the skill package](https://github.com/Cata-Lnitc/ai-skills/raw/refs/heads/main/video-creation/国风水墨漫剧工作流.skill) |
 
 ## Requirements Engineering
 
@@ -46,11 +47,17 @@ Update a label, product code, or measurement in an image. [Download the collecti
 
 [Editing guide](image-editing/README.md) · [Optional scripts and pixel checks](image-editing/seamless-text-edit/references/local-tools.md)
 
+## Video Creation
+
+Plan a Chinese ink-wash motion comic around a single visual idea. A ripple in a pond can become a moon reflected in a boat. The storyboard tracks where the circle lands in both frames, how the camera moves, and when the sound changes.
+
+[Choose one of seven prompts](video-creation/README.md#copy-a-prompt) to write a script, design a character, connect two shots, prepare a cut, or review footage. Planning works with text alone. Rendering and audio depend on the tools available to your assistant.
+
 ## Use a skill folder
 
-1. Download and extract the collection. Find `ai-requirements-engineering`, `liquid-dashboard-interactions`, or `seamless-text-edit`.
+1. Download and extract the collection. Find `ai-requirements-engineering`, `liquid-dashboard-interactions`, `seamless-text-edit`, or `guofeng-ink-manju-workflow`.
 2. Copy the selected folder, including its `SKILL.md` and any supporting files, into the skill location used by your assistant. Keep the folder name intact. Check for local changes before replacing an existing copy.
-3. Start a new session and select the skill. In Codex, the explicit calls are `$ai-requirements-engineering`, `$liquid-dashboard-interactions`, and `$seamless-text-edit`. Other tools may use a different invocation method.
+3. Start a new session and select the skill. In Codex, the explicit calls are `$ai-requirements-engineering`, `$liquid-dashboard-interactions`, `$seamless-text-edit`, and `$guofeng-ink-manju-workflow`. Other tools may use a different invocation method.
 
 For a single request, open the relevant instructions and provide only the context the task needs. The [original requirements engineering repository](https://github.com/Cata-Lnitc/ai-requirements-engineering) remains available separately.
 
