@@ -7,7 +7,7 @@ Write a specification, design dashboard interactions, edit text in a screenshot,
 | [Requirements Engineering](requirements-engineering/README.md) | Turn notes into a product specification, a coding prompt, a task plan, or a one-page brief | [Copy a prompt](requirements-engineering/README.md#copy-a-prompt) · [Read the skill](requirements-engineering/ai-requirements-engineering/SKILL.md) · [Download the skill package](https://github.com/Cata-Lnitc/ai-skills/raw/refs/heads/main/requirements-engineering/智能需求工程.skill) |
 | [Liquid Highlight and Dashboard Interactions](ui-interactions/README.md) | Add motion to navigation, charts, filters, and keyboard search without changing business rules | [Copy a prompt](ui-interactions/README.md#copy-a-prompt) · [Read the skill](ui-interactions/liquid-dashboard-interactions/SKILL.md) · [View the demo source](ui-interactions/liquid-dashboard-interactions/assets/dashboard.html) |
 | [Seamless Text Edit](image-editing/README.md) | Replace one line in a screenshot or label and keep the surrounding layout | [Copy a prompt](image-editing/README.md#copy-a-prompt) · [Read the skill](image-editing/seamless-text-edit/SKILL.md) · [View the offline editor source](image-editing/seamless-text-edit/assets/editor.html) |
-| [Universal Film Production Kit](video-creation/README.md) | Study a reference, storyboard a scene, plan an animation, or review a finished cut | [Copy a prompt](video-creation/README.md#copy-a-prompt) · [Read the skill](video-creation/universal-film-production/SKILL.md) · [Download the skill package](https://github.com/Cata-Lnitc/ai-skills/raw/refs/heads/main/video-creation/通用影视制作技能包.skill) |
+| [Universal Film Production Kit](video-creation/README.md) | Plan a scene, animate a story, turn a poem into a film, or review a cut | [Copy a prompt](video-creation/README.md#copy-a-prompt) · [Read the skill](video-creation/universal-film-production/SKILL.md) · [Download the skill package](https://github.com/Cata-Lnitc/ai-skills/raw/refs/heads/main/video-creation/通用影视制作技能包.skill) |
 
 ## Requirements Engineering
 
@@ -49,9 +49,11 @@ Update a label, product code, or measurement in an image. [Download the collecti
 
 ## Video Creation
 
-The [Universal Film Production Kit](video-creation/README.md) covers live-action drama, documentaries, action scenes, animation, and Chinese ink-wash motion comics. Start with a reference clip, a line of dialogue, or an existing edit. Trace a cut back to the action, sound, or change in perspective that makes it work.
+The [Universal Film Production Kit](video-creation/README.md) covers live-action drama, documentaries, action scenes, animation, poetry films, and Chinese ink-wash motion comics. Start with a reference clip, a line of dialogue, or an existing edit. Trace a cut back to the action, sound, or change in perspective that makes it work.
 
-[Copy one of seven prompts](video-creation/README.md#copy-a-prompt) or [try a 15-second storyboard](video-creation/README.md#try-a-15-second-scene). The kit includes three original SEKO text examples and guidance for Jimeng. Media generation requires access to the relevant tools.
+[Choose from 10 prompts](video-creation/README.md#copy-a-prompt) or [try a 15-second storyboard](video-creation/README.md#try-a-15-second-scene). The kit includes three original SEKO examples and a guide to working with Jimeng.
+
+**[Build a poetry film](video-creation/README.md#build-a-poetry-film)** · Follow a [22-second edit](video-creation/universal-film-production/references/poetry-dengshanwu.md) from the first spoken line to the final frame. Start with the [film prompt](video-creation/README.md#make-a-poetry-film) or use the [caption and cover templates](video-creation/README.md#caption-and-cover-templates) in your own edit.
 
 ## Use a skill folder
 

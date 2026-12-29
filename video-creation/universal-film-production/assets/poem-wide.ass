@@ -1,0 +1,85 @@
+[Script Info]
+Title: 江上暮
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 804
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Shadow, Outline, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Ink,Zhi Mang Xing,80,&H00342921,&H00342921,&H00342921,&HFF000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:02.00,Ink,Corner1,0,0,0,,{\an7\pos(0,0)\1c&H376491&\bord0\shad0\alpha&H4C&\p1}m 33 33 l 100 33 100 34.45 33 34.45{\p0}
+Dialogue: 1,0:00:00.00,0:00:02.00,Ink,Corner2,0,0,0,,{\an7\pos(0,0)\1c&H376491&\bord0\shad0\alpha&H4C&\p1}m 33 33 l 34.45 33 34.45 100 33 100{\p0}
+Dialogue: 1,0:00:00.00,0:00:02.00,Ink,Corner3,0,0,0,,{\an7\pos(0,0)\1c&H7EC1E7&\bord0\shad0\alpha&H4C&\p1}m 33 771 l 100 771 100 772.45 33 772.45{\p0}
+Dialogue: 1,0:00:00.00,0:00:02.00,Ink,Corner4,0,0,0,,{\an7\pos(0,0)\1c&H7EC1E7&\bord0\shad0\alpha&H4C&\p1}m 33 704 l 34.45 704 34.45 771 33 771{\p0}
+Dialogue: 1,0:00:00.00,0:00:02.00,Ink,Corner5,0,0,0,,{\an7\pos(0,0)\1c&H7EC1E7&\bord0\shad0\alpha&H4C&\p1}m 1820 33 l 1887 33 1887 34.45 1820 34.45{\p0}
+Dialogue: 1,0:00:00.00,0:00:02.00,Ink,Corner6,0,0,0,,{\an7\pos(0,0)\1c&H7EC1E7&\bord0\shad0\alpha&H4C&\p1}m 1887 33 l 1888.45 33 1888.45 100 1887 100{\p0}
+Dialogue: 1,0:00:00.00,0:00:02.00,Ink,Corner7,0,0,0,,{\an7\pos(0,0)\1c&H7EC1E7&\bord0\shad0\alpha&H4C&\p1}m 1820 771 l 1887 771 1887 772.45 1820 772.45{\p0}
+Dialogue: 1,0:00:00.00,0:00:02.00,Ink,Corner8,0,0,0,,{\an7\pos(0,0)\1c&H7EC1E7&\bord0\shad0\alpha&H4C&\p1}m 1887 704 l 1888.45 704 1888.45 771 1887 771{\p0}
+Dialogue: 1,0:00:00.00,0:00:02.00,Ink,Rule9,0,0,0,,{\an7\pos(0,0)\1c&H3E76A3&\bord0\shad0\alpha&H68&\p1}m 874 99 l 875 99 875 693 874 693{\p0}
+Dialogue: 1,0:00:00.00,0:00:02.00,Ink,Rule10,0,0,0,,{\an7\pos(0,0)\1c&H356396&\bord0\shad0\alpha&H38&\p1}m 873 99 l 876 99 876 120 873 120{\p0}
+Dialogue: 1,0:00:00.00,0:00:02.00,Ink,Rule11,0,0,0,,{\an7\pos(0,0)\1c&H356396&\bord0\shad0\alpha&H38&\p1}m 873 672 l 876 672 876 693 873 693{\p0}
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,Title01,0,0,0,,{\an5\pos(976,196)\fs169\1c&H2B2715&\3c&H2B2715&\bord0.72\shad0\alpha&H00&}江
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,Title02,0,0,0,,{\an5\pos(976,338)\fs169\1c&H2B2715&\3c&H2B2715&\bord0.72\shad0\alpha&H00&}上
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,Title03,0,0,0,,{\an5\pos(976,480)\fs169\1c&H2B2715&\3c&H2B2715&\bord0.72\shad0\alpha&H00&}暮
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L01_C01,0,0,0,,{\an5\pos(792,155)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}暮
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L01_C02,0,0,0,,{\an5\pos(792,238)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}雨
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L01_C03,0,0,0,,{\an5\pos(792,321)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}初
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L01_C04,0,0,0,,{\an5\pos(792,404)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}收
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L01_C05,0,0,0,,{\an5\pos(792,487)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}渡
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L01_C06,0,0,0,,{\an5\pos(792,570)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}口
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L01_C07,0,0,0,,{\an5\pos(792,653)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}凉
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L02_C01,0,0,0,,{\an5\pos(713,155)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}一
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L02_C02,0,0,0,,{\an5\pos(713,238)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}篙
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L02_C03,0,0,0,,{\an5\pos(713,321)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}摇
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L02_C04,0,0,0,,{\an5\pos(713,404)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}碎
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L02_C05,0,0,0,,{\an5\pos(713,487)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}半
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L02_C06,0,0,0,,{\an5\pos(713,570)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}江
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L02_C07,0,0,0,,{\an5\pos(713,653)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}光
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L03_C01,0,0,0,,{\an5\pos(618,155)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}青
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L03_C02,0,0,0,,{\an5\pos(618,238)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}山
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L03_C03,0,0,0,,{\an5\pos(618,321)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}隔
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L03_C04,0,0,0,,{\an5\pos(618,404)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}岸
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L03_C05,0,0,0,,{\an5\pos(618,487)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}留
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L03_C06,0,0,0,,{\an5\pos(618,570)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}残
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L03_C07,0,0,0,,{\an5\pos(618,653)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}照
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L04_C01,0,0,0,,{\an5\pos(539,155)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}白
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L04_C02,0,0,0,,{\an5\pos(539,238)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}鸟
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L04_C03,0,0,0,,{\an5\pos(539,321)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}随
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L04_C04,0,0,0,,{\an5\pos(539,404)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}舟
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L04_C05,0,0,0,,{\an5\pos(539,487)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}过
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L04_C06,0,0,0,,{\an5\pos(539,570)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}短
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L04_C07,0,0,0,,{\an5\pos(539,653)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}墙
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L05_C01,0,0,0,,{\an5\pos(444,155)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}橹
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L05_C02,0,0,0,,{\an5\pos(444,238)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}声
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L05_C03,0,0,0,,{\an5\pos(444,321)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}渐
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L05_C04,0,0,0,,{\an5\pos(444,404)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}缓
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L05_C05,0,0,0,,{\an5\pos(444,487)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}风
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L05_C06,0,0,0,,{\an5\pos(444,570)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}初
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L05_C07,0,0,0,,{\an5\pos(444,653)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}定
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L06_C01,0,0,0,,{\an5\pos(365,155)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}茶
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L06_C02,0,0,0,,{\an5\pos(365,238)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}气
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L06_C03,0,0,0,,{\an5\pos(365,321)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}微
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L06_C04,0,0,0,,{\an5\pos(365,404)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}温
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L06_C05,0,0,0,,{\an5\pos(365,487)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}夜
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L06_C06,0,0,0,,{\an5\pos(365,570)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}未
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L06_C07,0,0,0,,{\an5\pos(365,653)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}央
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L07_C01,0,0,0,,{\an5\pos(270,155)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}回
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L07_C02,0,0,0,,{\an5\pos(270,238)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}首
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L07_C03,0,0,0,,{\an5\pos(270,321)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}来
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L07_C04,0,0,0,,{\an5\pos(270,404)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}时
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L07_C05,0,0,0,,{\an5\pos(270,487)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}千
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L07_C06,0,0,0,,{\an5\pos(270,570)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}里
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L07_C07,0,0,0,,{\an5\pos(270,653)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}水
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L08_C01,0,0,0,,{\an5\pos(191,155)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}一
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L08_C02,0,0,0,,{\an5\pos(191,238)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}灯
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L08_C03,0,0,0,,{\an5\pos(191,321)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}深
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L08_C04,0,0,0,,{\an5\pos(191,404)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}处
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L08_C05,0,0,0,,{\an5\pos(191,487)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}是
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L08_C06,0,0,0,,{\an5\pos(191,570)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}家
+Dialogue: 2,0:00:00.00,0:00:02.00,Ink,L08_C07,0,0,0,,{\an5\pos(191,653)\fs87\1c&H34301F&\3c&H34301F&\bord0.28\shad0\alpha&H00&}乡
+Comment: 3,0:00:00.00,0:00:02.00,Ink,SealBox,0,0,0,,{\an7\pos(0,0)\1c&H2A399C&\bord0\shad0\alpha&H00&\p1}m 953 594 l 965 593 l 981 594 l 998 593 l 999 613 l 998 632 l 999 660 l 998 672 l 973 673 l 953 672 l 952 651 l 953 634 l 952 616{\p0}
+Comment: 4,0:00:00.00,0:00:02.00,Ink,Seal01,0,0,0,,{\an5\pos(976,615)\fs46\1c&HBEE7FD&\bord0\shad0}印
+Comment: 4,0:00:00.00,0:00:02.00,Ink,Seal02,0,0,0,,{\an5\pos(976,651)\fs46\1c&HBEE7FD&\bord0\shad0}文
